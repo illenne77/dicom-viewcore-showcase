@@ -101,7 +101,7 @@ Contact: open an issue in this repository's [Issues](../../issues).
 
 ## Source code
 
-ViewCore is being built as a product for sale, so its source code is not published. If you would like to see the code, get in touch; I can walk you through it over a screen share.
+ViewCore is being built as a product for sale, so its source code is not published. If you would like to see the code, get in touch; a walkthrough over a screen share can be arranged.
 
 ## Images in this page
 
