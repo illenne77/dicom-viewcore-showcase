@@ -95,9 +95,7 @@ flowchart TD
 
 No volume rendering, oblique or curved MPR, DICOMweb, DICOM TLS, modality worklist, display calibration, or image analysis of its own. It makes no claim of conformance to any IHE profile. It has not been tested on a hospital network or against a commercial PACS.
 
-## About
-
-ViewCore is made by one independent developer.
+## Contact
 
 Contact: open an issue in this repository's [Issues](../../issues).
 
