@@ -89,7 +89,7 @@ flowchart TD
 - Pixels are kept in native memory, not on the .NET managed heap. When the image memory budget (1024–4096 MB, depending on installed memory) is exceeded, images that are not on screen are released first.
 - Rendering runs on a worker thread owned by the app, which handles only the latest request per viewport. Zero bytes allocated on the render path is one of the measured criteria.
 - Without a hardware graphics adapter it falls back to software rendering.
-- Automated tests: 843 unit tests (840 pass; 3 are manual tests that need a real PACS and are skipped) and 2 headless UI tests, run in CI on every push (as of 2026-12-10).
+- Automated tests: 841 unit tests (838 pass; 3 are manual tests that need a real PACS and are skipped) and 2 headless UI tests, run in CI on every push (as of 2026-12-13).
 
 ## What it does not do
 
